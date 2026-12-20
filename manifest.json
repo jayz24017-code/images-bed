@@ -1,0 +1,56 @@
+{
+ "schemaVersion": 1,
+ "dataVersion": "20261220211307",
+ "base": "https://raw.githubusercontent.com/jayz24017-code/images-bed/anime-cloud/",
+ "files": {
+  "studios": {
+   "path": "data/anime.json",
+   "sha256": "80892c530fac01b05bc6e5148544a75f33b9bc8c55118344077a260265d55438",
+   "bytes": 528903
+  },
+  "nat": {
+   "path": "data/anime_national.json",
+   "sha256": "a2452ccd4f6b4e339466b4d633ed1e03606fb5d60e2020a3cc38b278958b9acc",
+   "bytes": 9435
+  },
+  "aimg": {
+   "path": "data/anime_img.json",
+   "sha256": "166e5dc8026498fb05b428ccc07cebf54bb800832212dff7c81e1211caffeeda",
+   "bytes": 779017
+  },
+  "staff": {
+   "path": "data/anime_staff.json",
+   "sha256": "3746e70aa573bfa0b57118406ed702ae2565b52d599e21ceee8d8ac70438f8e5",
+   "bytes": 992955
+  },
+  "ser": {
+   "path": "data/anime_series.json",
+   "sha256": "94a31d0a860b37ba5621276b13e8cae34bff94e823fb4a898c577d3a86397c50",
+   "bytes": 24170
+  },
+  "altzh": {
+   "path": "data/anime_altzh.json",
+   "sha256": "4ca7abadbec559fbe9020880f1dc46ebed8832ebac89dc1d39cbcb8fa1859b1f",
+   "bytes": 3502
+  },
+  "airing": {
+   "path": "data/anime_airing.json",
+   "sha256": "07ad6f099aebd380fa9c5b9f0097af78d50baccd2a17358c8be0ef68f3cb5e6e",
+   "bytes": 84519
+  },
+  "aextra_rank": {
+   "path": "data/an_extra.json",
+   "sha256": "598b454ab0bb0dcdaa2f1da87bb10e70695239293ded80293f39a33e2f6b1890",
+   "bytes": 47541
+  },
+  "thumb": {
+   "path": "data/an_thumb_remote.json",
+   "sha256": "bec9af764163838c6c97b39efc766f1916030c8dcdff0f4cb0f0d0ac14b10dae",
+   "bytes": 624208
+  }
+ },
+ "counts": {
+  "works": 4060,
+  "thumbs": 3990
+ }
+}
